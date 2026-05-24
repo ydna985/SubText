@@ -1,0 +1,96 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+html {
+  background:
+    radial-gradient(circle at top left, rgba(255, 255, 255, 0.12), transparent 26%),
+    radial-gradient(circle at 80% 10%, rgba(106, 97, 255, 0.18), transparent 30%),
+    linear-gradient(180deg, #050507 0%, #090a10 36%, #050507 100%);
+  min-height: 100%;
+}
+
+body {
+  min-height: 100vh;
+  color: white;
+  background: transparent;
+  font-feature-settings: 'cv02', 'cv03', 'cv04', 'cv11';
+}
+
+* {
+  border-color: rgba(255, 255, 255, 0.08);
+}
+
+::selection {
+  background: rgba(255, 255, 255, 0.18);
+  color: white;
+}
+
+.subtext-grid {
+  background-image: linear-gradient(rgba(255, 255, 255, 0.05) 1px, transparent 1px), linear-gradient(90deg, rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+.glass {
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(22px);
+}
+
+.react-flow__attribution {
+  display: none;
+}
+
+.react-flow__minimap {
+  border-radius: 18px;
+  overflow: hidden;
+}
+
+.react-flow__controls {
+  border: 1px solid rgba(255, 255, 255, 0.08) !important;
+  border-radius: 18px !important;
+  overflow: hidden;
+  box-shadow: 0 14px 36px rgba(0, 0, 0, 0.35);
+}
+
+.react-flow__controls-button {
+  background: rgba(24, 28, 40, 0.98) !important;
+  color: white !important;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08) !important;
+}
+
+.react-flow__controls-button:hover {
+  background: rgba(255, 255, 255, 0.12) !important;
+}
+
+.react-flow__controls-button svg {
+  fill: white !important;
+  stroke: white !important;
+}
+
+.react-flow__handle {
+  background: rgba(255, 255, 255, 0.75) !important;
+}
+
+.react-flow__edge-path {
+  stroke-linecap: round;
+}
+
+.react-flow__edge-text {
+  fill: #ffffff !important;
+  font-weight: 700 !important;
+  font-size: 12px !important;
+  paint-order: stroke fill !important;
+  stroke: rgba(0, 0, 0, 0.65) !important;
+  stroke-width: 3px !important;
+}
+
+.react-flow__edge-textbg {
+  fill: rgba(10, 12, 20, 0.96) !important;
+  rx: 14px;
+  ry: 14px;
+}
